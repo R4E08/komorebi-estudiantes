@@ -17,4 +17,4 @@ Incluye 19 fondos generados con IA. La rotación es local, cambia cada 30 minuto
 
 ## Apoya el proyecto
 
-La descarga es gratuita. El enlace de apoyo voluntario se añadirá más adelante.
+La descarga es gratuita. Si Komorebi te ahorra tiempo y quieres apoyar su mantenimiento, puedes [invitarme a un café en Ko-fi](https://ko-fi.com/r4e08).
