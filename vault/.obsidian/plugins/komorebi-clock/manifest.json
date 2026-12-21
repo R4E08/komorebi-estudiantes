@@ -1,0 +1,9 @@
+{
+  "id": "komorebi-clock",
+  "name": "Komorebi Clock",
+  "version": "1.2.0",
+  "minAppVersion": "1.9.0",
+  "description": "Fondos locales por hora y controles de apariencia.",
+  "author": "Komorebi",
+  "isDesktopOnly": false
+}

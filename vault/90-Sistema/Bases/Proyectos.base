@@ -1,0 +1,39 @@
+filters:
+  and:
+  - file.inFolder("03-Proyectos/Iniciativas")
+  - tipo == "proyecto"
+views:
+- type: table
+  name: Todos
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - entrega
+- type: table
+  name: En curso
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - entrega
+  filters:
+    and:
+    - estado == "en curso"
+  sort:
+  - property: entrega
+    direction: ASC
+- type: table
+  name: Hoy
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - entrega
+  filters:
+    and:
+    - prioridad == "hoy"
+    - estado != "terminado"
+  sort:
+  - property: entrega
+    direction: ASC

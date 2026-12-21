@@ -1,0 +1,38 @@
+filters:
+  and:
+  - file.inFolder("04-Estudio/Cursos")
+  - tipo == "curso"
+views:
+- type: table
+  name: Todos
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - repasar
+- type: table
+  name: Hoy
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - repasar
+  filters:
+    and:
+    - prioridad == "hoy"
+    - estado != "terminado"
+- type: table
+  name: Repasar
+  order:
+  - file.name
+  - estado
+  - siguiente
+  - repasar
+  filters:
+    and:
+    - '!repasar.isEmpty()'
+    - repasar <= today()
+    - estado != "terminado"
+  sort:
+  - property: repasar
+    direction: ASC
