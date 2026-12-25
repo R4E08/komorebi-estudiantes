@@ -1,36 +1,56 @@
 # Komorebi Estudiantes 🌿
 
-Una plantilla gratuita de Obsidian, en español, para decidir **qué estudiar hoy, qué repasar y qué entrega va primero**.
+**A free Obsidian vault template for students. Study with calm, make progress with intention.**
 
-**[⬇ Descargar el ZIP gratis](https://github.com/R4E08/komorebi-estudiantes/releases/download/v0.1.0/Komorebi-Estudiantes-v0.1.0.zip)** · [Notas de la beta](https://github.com/R4E08/komorebi-estudiantes/releases/tag/v0.1.0) · [☕ Apoyar en Ko-fi](https://ko-fi.com/r4e08)
+Organize courses, notes, reviews and project deadlines without building a system from scratch. Komorebi is a ready-to-use **Spanish-language** student vault with a calm, customizable visual style.
 
-![Home de Komorebi Estudiantes: paisaje nocturno, reloj local y tarjetas de Hoy, Estudio y Proyectos](docs/home.png)
+[![Download free ZIP](https://img.shields.io/badge/Download-Free%20ZIP-268f7c?style=for-the-badge)](https://github.com/R4E08/komorebi-estudiantes/releases/download/v0.1.0/Komorebi-Estudiantes-v0.1.0.zip)
+[![Version](https://img.shields.io/badge/Version-v0.1.0%20beta-766ca8?style=for-the-badge)](https://github.com/R4E08/komorebi-estudiantes/releases/tag/v0.1.0)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20the%20project-ff775e?style=for-the-badge)](https://ko-fi.com/r4e08)
 
-## Qué encontrarás
+**[🇪🇸 Leer en español](docs/README.es.md)** · [Full screenshot](docs/home.png) · [Report an issue](https://github.com/R4E08/komorebi-estudiantes/issues)
 
-| Panel | Para qué sirve |
+![Komorebi Estudiantes: free Obsidian student vault with a real screenshot of its Home dashboard](docs/social-preview.png)
+
+## What's inside
+
+| Dashboard | What it helps you do |
 | --- | --- |
-| **Hoy** | Ver las prioridades de estudio y los proyectos que tocan hoy. |
-| **Estudio** | Organizar cursos, apuntes y repasos pendientes. |
-| **Proyectos** | Seguir cada entrega por estado y decidir su próxima acción. |
+| **Today** | Choose study priorities and your next actions. |
+| **Study** | Manage courses, notes, milestones and upcoming reviews using Obsidian Bases. |
+| **Projects** | Track assignments by status and next action. |
+| **Weekly review & inbox** | Capture ideas quickly and review progress. |
+| **Templates** | Reusable course, project and Cornell note templates. |
+| **Atmosphere** | 19 AI-generated wallpapers, a local clock and optional 30-minute rotation. |
 
-También incluye bandeja de captura, revisión semanal, plantillas reutilizables, un curso y un proyecto ficticios, y **19 fondos generados con IA** con rotación local opcional.
+A fictional example course and project help you learn the system. Replace them with your own. Data stays in your vault; no external account is required.
 
-## Empieza en cinco minutos
+<details>
+<summary>View the full Home screenshot</summary>
 
-1. Descarga el **ZIP de la plantilla** del enlace de arriba y descomprímelo. Si descargas el código del repositorio en lugar de la release, la bóveda está dentro de la carpeta `vault/`.
-2. En Obsidian 1.9 o posterior, elige **Abrir carpeta como bóveda** y selecciona **Komorebi Estudiantes**.
-3. Abre **EMPIEZA AQUÍ**. Activa el complemento principal **Bases** si no aparecen las tablas.
-4. Si quieres el fondo continuo y la rotación, activa **Komorebi Clock** solo si confías en el complemento. Puedes revisar su [código](src/komorebi-clock/main.js) y el [estilo CSS](src/estilos/komorebi-estudiantes.css) antes de hacerlo.
+![Actual Home dashboard: night landscape, clock and Today, Study and Projects cards](docs/home.png)
 
-La rotación es local, cambia cada 30 minutos y no necesita conectarse a una cuenta. La beta se probó en Obsidian de escritorio; el móvil aún no se ha verificado. No incluye sincronización ni conexiones a calendarios externos.
+</details>
 
-## Explora los archivos
+## Get started in five minutes
 
-En [`vault/`](vault/) puedes revisar las notas de ejemplo, las plantillas, las Bases, los 19 fondos y la configuración local. Es la misma bóveda limpia de la beta, sin datos personales ni cuentas. Si clonas el repositorio, abre **`vault/`** en Obsidian, no la raíz del repo.
+1. [Download the ready-to-use vault ZIP](https://github.com/R4E08/komorebi-estudiantes/releases/download/v0.1.0/Komorebi-Estudiantes-v0.1.0.zip) and extract it. Do not select the automatically generated “Source code” ZIP.
+2. In **Obsidian 1.9 or later**, select **Open folder as vault** and choose the extracted Komorebi Estudiantes folder.
+3. Open **EMPIEZA AQUÍ**. If tables are missing, enable Obsidian's core **Bases** plugin.
+4. To enable the continuous wallpaper and rotation, activate **Komorebi Clock** only if you trust the plugin. Review its [source code](src/komorebi-clock/main.js) and [CSS](src/estilos/komorebi-estudiantes.css).
 
-## Apoya el proyecto
+> **Beta:** tested on Obsidian desktop. Mobile compatibility has not been verified. This vault does not include synchronization or external calendar connections. Its notes and UI labels are currently in Spanish.
 
-**Komorebi es gratis.** Si te ha servido y quieres ayudar a mantenerlo, puedes [invitarme a un café en Ko-fi](https://ko-fi.com/r4e08). El aporte es puntual, con **importe libre desde 2 €**, sin suscripción.
+## Explore the files
 
-Si encuentras algo que no funciona o tienes una sugerencia, puedes [abrir una incidencia en GitHub](https://github.com/R4E08/komorebi-estudiantes/issues).
+- [vault/](vault/): the clean example vault, notes, templates, Bases, wallpapers and configuration. If you clone the repository, open **vault/** in Obsidian, not the repository root.
+- [src/](src/): source code for the local clock plugin and styles.
+- [Release v0.1.0](https://github.com/R4E08/komorebi-estudiantes/releases/tag/v0.1.0): vault ZIP and SHA-256 checksum.
+
+## Español
+
+Komorebi Estudiantes es una bóveda gratuita de Obsidian en español para organizar estudios, repasos y proyectos. [Lee la documentación completa en español](docs/README.es.md) para ver todas las funciones y los pasos de instalación.
+
+## Support the project
+
+Komorebi is free. If it helps you, consider leaving a star ⭐ so other students can discover it, [reporting an issue or suggesting an improvement](https://github.com/R4E08/komorebi-estudiantes/issues), or [buying me a coffee on Ko-fi](https://ko-fi.com/r4e08). Donations are optional, one-time, starting at €2 with no subscription.
